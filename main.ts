@@ -32,14 +32,14 @@ type Draft = {
 const drafts: Draft[] = [
   {
     name: "replacement-shopping",
-    line: "You bought me a case, a charger, and a screen protector — then started shopping for my replacement. On me.",
+    line: "You bought me a case, a charger, and a screen protector — then started shopping for my replacement in front of me. On me.",
     marks: [3, 3, 3, 3, 3],
     why: [
       "betrayal lands as a laugh, not a nod: care, then replacement, then the two-word sting",
       "one idea: the owner shops for a new phone on the old phone",
       "only a phone can say this; it watched the shopping happen on its own screen and feels it",
-      "the care list sets up devotion, 'replacement' breaks it, 'On me' breaks it again and is instantly believed",
-      "the last two words carry the whole joke to a friend intact",
+      "two-stage turn: 'in front of me' already sounds like the punchline, then 'On me' tops it — surprising, and believed at once",
+      "the closing escalation is the part a friend repeats the same day",
     ],
   },
   {
